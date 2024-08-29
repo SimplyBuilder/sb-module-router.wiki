@@ -1,7 +1,7 @@
-- [Installation](Installation)
-- [ESM Import Module](ESM-Import-Module)
-- Importing the Module
-- Creating/Retrieving the Router Instance
-- Subscribe/Unsubscribe to Router Events
-- Register/UnRegister/Redirect/Integrate a Route
-- Navigate/State Route
+- [Installation](installation)
+- [ESM Import Module](esm-import-module)
+- [Importing the Module](importing-module)
+- [Creating/Retrieving the Router Instance](creating-retrieving-router-instance)
+- [Subscribe/Unsubscribe to Router Events](subscribe-unsubscribe-router-events)
+- [Register/UnRegister/Redirect/Integrate a Route](register-unregister-redirect-integrate-route)
+- [Navigate/State Route](navigate-state-route)
