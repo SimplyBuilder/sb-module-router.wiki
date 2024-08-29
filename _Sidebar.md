@@ -1,5 +1,5 @@
 - [Installation](Installation)
-- ESM Import Module
+- [ESM Import Module](ESM Import Module)
 - Importing the Module
 - Creating/Retrieving the Router Instance
 - Subscribe/Unsubscribe to Router Events
