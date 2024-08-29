@@ -1,3 +1,10 @@
+### Backend Integration
+
+To integrate a dynamic route into to backend, you need to register the request function when creating the instance.
+The function(promise) must return the registration data specified below.
+The route will be automatically registered on the first request, and will remain in memory until the instance is destroyed.      
+
+
 ### `instance.register(id: string| {id: string, title: string, redirect: string}): Boolean`
 
 - **Description**: Registers a route using either a string or an object for more options.
