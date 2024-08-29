@@ -1,4 +1,4 @@
-- Installation
+- Installation[Installation](Installation)
 - ESM Import Module
 - Importing the Module
 - Creating/Retrieving the Router Instance
